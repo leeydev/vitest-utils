@@ -1,0 +1,14 @@
+{
+  "name": "vitest-utils",
+  "version": "1.0.0",
+  "description": "Professional vitest-utils built with modern JavaScript/TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
